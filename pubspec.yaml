@@ -1,0 +1,23 @@
+name: metaengine_graphql_dart_dio
+description: Generate a Dart Dio client and models from a GraphQL schema.
+version: 1.0.0
+homepage: https://www.metaengine.eu/
+repository: https://github.com/meta-engine/metaengine-graphql-dart-dio
+
+environment:
+  sdk: ^3.4.0
+
+platforms:
+  linux:
+  macos:
+  windows:
+
+executables:
+  metaengine_graphql_dart_dio:
+
+dependencies:
+  crypto: ^3.0.3
+  path: ^1.9.0
+
+dev_dependencies:
+  test: ^1.25.2
